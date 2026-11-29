@@ -1,0 +1,35 @@
+{
+  "theme": "Obsidian / Botanical Future",
+  "colors": {
+    "background": "#101411",
+    "surface": "#171D18",
+    "surfaceRaised": "#202821",
+    "border": "#343E35",
+    "text": "#F3F5EF",
+    "muted": "#A4AAA4",
+    "signal": "#D9FA73",
+    "comparison": "#FF9278"
+  },
+  "spacingPx": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "radiusPx": [
+    12,
+    16,
+    22,
+    24
+  ],
+  "contentMaxPx": 1320,
+  "motionMs": {
+    "feedback": 150,
+    "selection": 260,
+    "entrance": 450
+  }
+}

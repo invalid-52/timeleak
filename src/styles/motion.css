@@ -1,0 +1,112 @@
+/* ==========================================================================
+   TIMELEAK Motion System
+   ========================================================================== */
+
+@keyframes tl-orbit-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes tl-orbit-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes tl-pulse-soft {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.tl-orbit-group {
+  transform-origin: 420px 330px;
+  animation: tl-orbit-slow 38s linear infinite;
+}
+
+.tl-orbit-group-reverse {
+  transform-origin: 420px 330px;
+  animation: tl-orbit-reverse 28s linear infinite;
+}
+
+.tl-chronosphere-paused .tl-orbit-group,
+.tl-chronosphere-paused .tl-orbit-group-reverse {
+  animation-play-state: paused;
+}
+
+/* One-time subtle section reveal; content stays visible by default */
+.tl-reveal {
+  transition:
+    opacity var(--motion-entrance) var(--ease-standard),
+    transform var(--motion-entrance) var(--ease-standard);
+}
+
+.tl-reveal[data-reveal='pending'] {
+  opacity: 0.01;
+  transform: translateY(12px);
+}
+
+.tl-reveal[data-reveal='visible'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reduced / Off motion settings */
+:root[data-motion='reduced'] .tl-orbit-group,
+:root[data-motion='reduced'] .tl-orbit-group-reverse,
+:root[data-motion='off'] .tl-orbit-group,
+:root[data-motion='off'] .tl-orbit-group-reverse {
+  animation: none;
+}
+
+:root[data-motion='reduced'] .tl-reveal,
+:root[data-motion='off'] .tl-reveal {
+  transition: none;
+  opacity: 1;
+  transform: none;
+}
+
+:root[data-motion='off'] *,
+:root[data-motion='off'] *::before,
+:root[data-motion='off'] *::after {
+  transition-duration: 0.001ms !important;
+  animation-duration: 0.001ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-motion='system'] .tl-orbit-group,
+  :root[data-motion='system'] .tl-orbit-group-reverse {
+    animation: none;
+  }
+
+  :root[data-motion='system'] .tl-reveal {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  :root[data-motion='system'] *,
+  :root[data-motion='system'] *::before,
+  :root[data-motion='system'] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-motion='system'] {
+    scroll-behavior: auto;
+  }
+}

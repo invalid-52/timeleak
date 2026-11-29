@@ -1,0 +1,150 @@
+{
+  "brand": "TIMELEAK",
+  "signature": "RHLIVERSE",
+  "assets": [
+    {
+      "source": "assets/chronosphere-hero.svg",
+      "preview_png": "assets/chronosphere-hero.png",
+      "width": 840,
+      "height": 660,
+      "usage": "Decorative hero artwork; SVG preferred",
+      "is_reference": false
+    },
+    {
+      "source": "assets/grid-texture.svg",
+      "preview_png": "assets/grid-texture.png",
+      "width": 640,
+      "height": 400,
+      "usage": "Subtle optional instrument panel texture",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-book.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-connect.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-create.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-custom.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-film.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-focus.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-learn.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-outdoors.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/icon-rest.svg",
+      "preview_png": null,
+      "width": 48,
+      "height": 48,
+      "usage": "Optional goal/category icon; use accessible text label alongside icon",
+      "is_reference": false
+    },
+    {
+      "source": "assets/social-preview.svg",
+      "preview_png": "assets/social-preview.png",
+      "width": 1200,
+      "height": 630,
+      "usage": "Static Open Graph social preview, use PNG at 1200\u00d7630",
+      "is_reference": false
+    },
+    {
+      "source": "assets/time-flow-ribbon.svg",
+      "preview_png": "assets/time-flow-ribbon.png",
+      "width": 600,
+      "height": 260,
+      "usage": "Decorative scenario section artwork",
+      "is_reference": false
+    },
+    {
+      "source": "assets/timeleak-mark.svg",
+      "preview_png": "assets/timeleak-mark.png",
+      "width": 64,
+      "height": 64,
+      "usage": "Brand mark, favicon source",
+      "is_reference": false
+    },
+    {
+      "source": "assets/timeleak-wordmark-dark.svg",
+      "preview_png": "assets/timeleak-wordmark-dark.png",
+      "width": 360,
+      "height": 80,
+      "usage": "Header on dark surfaces",
+      "is_reference": false
+    },
+    {
+      "source": "assets/timeleak-wordmark-light.svg",
+      "preview_png": "assets/timeleak-wordmark-light.png",
+      "width": 360,
+      "height": 80,
+      "usage": "Header on light surfaces",
+      "is_reference": false
+    },
+    {
+      "source": "reference/desktop-design-reference.svg",
+      "preview_png": "reference/desktop-design-reference.png",
+      "width": 1440,
+      "height": 1100,
+      "usage": "Desktop concept; not a runtime screenshot or HTML substitute",
+      "is_reference": true
+    },
+    {
+      "source": "reference/mobile-design-reference.svg",
+      "preview_png": "reference/mobile-design-reference.png",
+      "width": 390,
+      "height": 844,
+      "usage": "Mobile concept; not a runtime screenshot or HTML substitute",
+      "is_reference": true
+    }
+  ]
+}

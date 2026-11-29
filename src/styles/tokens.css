@@ -1,0 +1,241 @@
+/* ==========================================================================
+   TIMELEAK Design Tokens — Obsidian / Botanical Future & Intentional Themes
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-display:
+    'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Spacing scale (8/12/16/24/32/48/64/96) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* Density-aware padding & gaps */
+  --card-pad: var(--space-5);
+  --section-gap: var(--space-8);
+  --grid-gap: var(--space-5);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --container-max: 1320px;
+
+  /* Motion tokens */
+  --motion-feedback: 150ms;
+  --motion-selection: 260ms;
+  --motion-entrance: 450ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Default: Obsidian / Botanical Future */
+  --bg: #101411;
+  --surface: #171d18;
+  --surface-raised: #202821;
+  --surface-hover: #263028;
+  --border: #343e35;
+  --border-strong: #4a574b;
+  --text: #f3f5ef;
+  --text-muted: #a4aaa4;
+  --signal: #d9fa73;
+  --signal-hover: #e4fc96;
+  --on-signal: #101411;
+  --comparison: #ff9278;
+  --on-comparison: #101411;
+
+  /* Chart series */
+  --chart-1: #d9fa73;
+  --chart-2: #8fd49e;
+  --chart-3: #ff9278;
+  --chart-4: #7cc6fe;
+  --chart-5: #e6c76b;
+  --chart-6: #b7a2f7;
+  --chart-track: #263027;
+  --chart-sleep: #1d251f;
+
+  /* States */
+  --focus-ring: #d9fa73;
+  --error: #ff8a7a;
+  --error-bg: rgba(255, 138, 122, 0.12);
+  --success: #a6f07c;
+  --disabled-bg: #1a201b;
+  --disabled-text: #6e766e;
+
+  /* Elevation (restrained) */
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+
+/* Paper Theme (Light ivory, dark ink, deep olive accent) */
+:root[data-theme='paper'] {
+  --bg: #f5f4ee;
+  --surface: #ffffff;
+  --surface-raised: #eae8df;
+  --surface-hover: #e0ddd2;
+  --border: #cfcbc0;
+  --border-strong: #a6a195;
+  --text: #161b17;
+  --text-muted: #505851;
+  --signal: #385918;
+  --signal-hover: #2c4612;
+  --on-signal: #ffffff;
+  --comparison: #b34027;
+  --on-comparison: #ffffff;
+
+  --chart-1: #385918;
+  --chart-2: #2d6a5b;
+  --chart-3: #b34027;
+  --chart-4: #245b8c;
+  --chart-5: #8f6414;
+  --chart-6: #5c478b;
+  --chart-track: #e1dfd5;
+  --chart-sleep: #d4d1c5;
+
+  --focus-ring: #385918;
+  --error: #b3261e;
+  --error-bg: rgba(179, 38, 30, 0.08);
+  --success: #2a631b;
+  --disabled-bg: #eae8df;
+  --disabled-text: #7a807a;
+
+  --shadow-popover: 0 16px 36px rgba(22, 27, 23, 0.12);
+  color-scheme: light;
+}
+
+/* Midnight Theme (Cool navy graphite, pale cyan) */
+:root[data-theme='midnight'] {
+  --bg: #0d1219;
+  --surface: #131b26;
+  --surface-raised: #1b2534;
+  --surface-hover: #222f42;
+  --border: #2b384b;
+  --border-strong: #41536e;
+  --text: #eef2f8;
+  --text-muted: #99a6b8;
+  --signal: #7ce2f4;
+  --signal-hover: #9cebfa;
+  --on-signal: #0d1219;
+  --comparison: #f59b82;
+  --on-comparison: #0d1219;
+
+  --chart-1: #7ce2f4;
+  --chart-2: #6ed3b0;
+  --chart-3: #f59b82;
+  --chart-4: #99b4ff;
+  --chart-5: #f2ce74;
+  --chart-6: #c8a6fa;
+  --chart-track: #202b3c;
+  --chart-sleep: #17202d;
+
+  --focus-ring: #7ce2f4;
+  --error: #ff8c82;
+  --error-bg: rgba(255, 140, 130, 0.12);
+  --success: #78e3b5;
+  --disabled-bg: #151e2b;
+  --disabled-text: #65748a;
+
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+/* Monochrome Theme (Neutral high-contrast) */
+:root[data-theme='monochrome'] {
+  --bg: #0e0e10;
+  --surface: #17171a;
+  --surface-raised: #222226;
+  --surface-hover: #2c2c32;
+  --border: #3b3b42;
+  --border-strong: #595964;
+  --text: #f7f7f8;
+  --text-muted: #adadb5;
+  --signal: #ffffff;
+  --signal-hover: #e5e5ea;
+  --on-signal: #0e0e10;
+  --comparison: #b8b8c2;
+  --on-comparison: #0e0e10;
+
+  --chart-1: #ffffff;
+  --chart-2: #c8c8d0;
+  --chart-3: #9696a0;
+  --chart-4: #d8d8e0;
+  --chart-5: #787882;
+  --chart-6: #e8e8ee;
+  --chart-track: #27272c;
+  --chart-sleep: #1c1c20;
+
+  --focus-ring: #ffffff;
+  --error: #ff9494;
+  --error-bg: rgba(255, 148, 148, 0.12);
+  --success: #d8f5d8;
+  --disabled-bg: #1b1b1f;
+  --disabled-text: #6e6e78;
+
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+/* Safe accent presets — contrast-verified per dark/light polarity */
+:root[data-accent='lime']:not([data-theme='paper']) {
+  --signal: #d9fa73;
+  --signal-hover: #e4fc96;
+  --on-signal: #101411;
+  --focus-ring: #d9fa73;
+  --chart-1: #d9fa73;
+}
+:root[data-accent='cyan']:not([data-theme='paper']) {
+  --signal: #7ce2f4;
+  --signal-hover: #9cebfa;
+  --on-signal: #0d1219;
+  --focus-ring: #7ce2f4;
+  --chart-1: #7ce2f4;
+}
+:root[data-accent='amber']:not([data-theme='paper']) {
+  --signal: #f5c76b;
+  --signal-hover: #f9d791;
+  --on-signal: #16120a;
+  --focus-ring: #f5c76b;
+  --chart-1: #f5c76b;
+}
+
+:root[data-theme='paper'][data-accent='olive'],
+:root[data-theme='paper'][data-accent='lime'] {
+  --signal: #385918;
+  --signal-hover: #2c4612;
+  --on-signal: #ffffff;
+  --focus-ring: #385918;
+  --chart-1: #385918;
+}
+:root[data-theme='paper'][data-accent='cyan'] {
+  --signal: #0f5c6e;
+  --signal-hover: #0a4654;
+  --on-signal: #ffffff;
+  --focus-ring: #0f5c6e;
+  --chart-1: #0f5c6e;
+}
+:root[data-theme='paper'][data-accent='amber'] {
+  --signal: #7a4b00;
+  --signal-hover: #5e3a00;
+  --on-signal: #ffffff;
+  --focus-ring: #7a4b00;
+  --chart-1: #7a4b00;
+}
+
+/* Density presets */
+:root[data-density='compact'] {
+  --card-pad: var(--space-4);
+  --section-gap: var(--space-6);
+  --grid-gap: var(--space-4);
+}
